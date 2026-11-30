@@ -1,10 +1,10 @@
-# 📦 Staff Inventory Management App
+# Staff Inventory Management App
 
 A professional, high-performance mobile and web inventory management application built with **Expo**, **React Native**, **Expo Router**, and **TypeScript**. Designed for warehouse staff to seamlessly scan product barcodes/QR codes, check live stock levels, and perform real-time CRUD operations.
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 * **Dual-Tab Interface (`index.tsx`):**
   * **Scanner & Search Tab:** Integrated camera barcode/QR scanner using `expo-camera` with tactile feedback (`expo-haptics`) and a web-friendly manual search fallback.
@@ -15,7 +15,7 @@ A professional, high-performance mobile and web inventory management application
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * **Framework:** [Expo](https://expo.dev/) (~58.0) with Expo Router (File-based routing)
 * **Language:** TypeScript
@@ -25,7 +25,7 @@ A professional, high-performance mobile and web inventory management application
 
 ---
 
-## ⚙️ Setup 
+## Setup 
 
 ### Install Dependencies
 Navigate into your project folder and install the required npm packages:
